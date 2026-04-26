@@ -1,0 +1,501 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Staatliches";
+  src: url(resource/fonts/Staatliches-Regular.ttf);
+}
+@font-face {
+  font-family: "Geist";
+  src: url(resource/fonts/Geist-VariableFont_wght.ttf);
+}
+header {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header nav {
+  width: 95%;
+  height: 95%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav a img{
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+header nav ul {
+  width: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav ul a {
+  font-family: "Staatliches";
+  font-size: 30px;
+  color: #000000;
+  text-decoration: none;
+}
+
+.black {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+}
+.black .center_black {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.black .center_black p {
+  font-family: "Geist";
+  text-align: center;
+  font-size: 16px;
+  color: #ffffff;
+  height: 15%;
+}
+.black .center_black h3 {
+  font-family: "Staatliches";
+  font-size: 60px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.reco {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.reco .left {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #CD9D65;
+}
+.reco .left .center_l {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.reco .left .center_l h5 {
+  height: 15%;
+  font-family: "Geist";
+  text-align: center;
+  font-size: 16px;
+  color: #000000;
+}
+.reco .left .center_l .cucan {
+  height: 50%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.reco .left .center_l .cucan .vutang {
+  width: 100%;
+  height: 14%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  border-bottom: 1px solid #000000;
+}
+.reco .left .center_l .cucan .vutang p {
+  width: 20%;
+  font-family: "Geist";
+  text-align: left;
+  font-size: 16px;
+  color: #000000;
+}
+.reco .left .center_l .cucan .vutang h2 {
+  width: 80%;
+  font-family: "Staatliches";
+  font-size: 24px;
+  color: #000000;
+  text-align: left;
+}
+.reco .right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(resource/image\ 390.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.reco .right .center_r {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.reco .right .center_r .founder {
+  width: 100%;
+  height: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6823529412);
+  border-radius: 15px;
+}
+.reco .right .center_r .founder .f_ce {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.reco .right .center_r .founder .f_ce div {
+  width: 25%;
+  height: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ffffff;
+  border-radius: 100%;
+  font-family: "Staatliches";
+  font-size: 24px;
+  color: #ffffff;
+}
+.reco .right .center_r .founder .f_ce h1 {
+  font-family: "Staatliches";
+  font-size: 128px;
+  color: #ffffff;
+}
+.reco .right .center_r .founder .f_ce img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.bochki {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.bochki img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+.bochki .right {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+}
+.bochki .right .center_r {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.bochki .right .center_r .verhushka {
+  width: 100%;
+  height: 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.bochki .right .center_r .verhushka p {
+  font-family: "Geist";
+  text-align: left;
+  font-size: 16px;
+  color: #ffffff;
+}
+.bochki .right .center_r .verhushka .cheto {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.bochki .right .center_r .verhushka .cheto div {
+  width: 100%;
+  height: 33%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.bochki .right .center_r .verhushka .cheto div h3 {
+  font-family: "Staatliches";
+  font-size: 24px;
+  color: #ffffff;
+}
+.bochki .right .center_r .nizushka {
+  width: 100%;
+  height: 25%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #ffffff;
+}
+.bochki .right .center_r .nizushka h1 {
+  font-family: "Staatliches";
+  font-size: 18vh;
+  color: #ffffff;
+}
+
+footer {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+}
+footer .footer {
+  width: 100%;
+  height: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer .footer .center_footer {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .verh {
+  width: 100%;
+  height: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .verh div {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .verh div a {
+  font-family: "Staatliches";
+  font-size: 30px;
+  color: #000000;
+  text-decoration: none;
+}
+footer .footer .center_footer .niz {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .niz img {
+  width: auto;
+  height: 80%;
+}
+footer .footer .center_footer .niz p {
+  text-align: left;
+  font-family: "Geist";
+  font-size: 18px;
+  color: #000000;
+}
+footer img {
+  width: 100%;
+  height: 10%;
+  object-fit: cover;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+@media screen and (max-width: 1024px) {
+  header {
+    width: 100%;
+    height: 8vh;
+  }
+  header nav {
+    width: 90%;
+    height: 90%;
+  }
+  header nav ul {
+    width: 40%;
+  }
+  header nav ul a {
+    font-size: 24px;
+  }
+  .reco {
+    height: 175vh;
+    flex-direction: column-reverse;
+  }
+  .reco .left {
+    width: 100%;
+  }
+  .reco .right {
+    width: 100%;
+  }
+  .reco .right .center_r .founder .f_ce {
+    justify-content: center;
+    align-items: center;
+  }
+  .reco .right .center_r .founder .f_ce h1 {
+    font-size: 108px;
+  }
+  .bochki {
+    height: 175vh;
+    flex-direction: column;
+  }
+  .bochki img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+  }
+  .bochki .right {
+    width: 100%;
+  }
+  footer .footer .center_footer .verh {
+    width: 100%;
+    height: 40%;
+    flex-direction: column;
+  }
+  footer .footer .center_footer .verh div {
+    width: 100%;
+    height: auto;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh div a {
+    font-size: 24px;
+  }
+  footer .footer .center_footer .niz {
+    align-items: center;
+  }
+  footer .footer .center_footer .niz img {
+    width: 90%;
+  }
+  footer .footer .center_footer .niz p {
+    font-size: 16px;
+  }
+  footer img {
+    height: 8%;
+  }
+}
+@media screen and (max-width: 425px) {
+  header {
+    width: 100%;
+    height: 15vh;
+  }
+  header nav {
+    width: 80%;
+    height: 80%;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  header nav ul {
+    width: 50%;
+    height: 60%;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .black .center_black h3 {
+    font-size: 4vh;
+  }
+  .reco {
+    height: 175vh;
+    flex-direction: column-reverse;
+  }
+  .reco .left {
+    width: 100%;
+  }
+  .reco .right {
+    width: 100%;
+  }
+  .reco .right .center_r .founder .f_ce {
+    justify-content: center;
+    align-items: center;
+  }
+  .reco .right .center_r .founder .f_ce h1 {
+    font-size: 8vh;
+  }
+  .bochki {
+    height: 175vh;
+    flex-direction: column;
+  }
+  .bochki img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+  }
+  .bochki .right {
+    width: 100%;
+  }
+  .bochki .right .center_r .nizushka h1 {
+    font-size: 12vh;
+  }
+  footer .footer .center_footer {
+    width: 90%;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh {
+    width: 100%;
+    height: 30%;
+    flex-direction: column;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh div {
+    width: 100%;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh div a {
+    font-size: 20px;
+  }
+  footer .footer .center_footer .niz {
+    width: 100%;
+    height: 20%;
+    align-items: center;
+    text-align: center;
+  }
+  footer .footer .center_footer .niz img {
+    width: 80%;
+    height: auto;
+  }
+  footer .footer .center_footer .niz p {
+    font-size: 12px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "Staatliches";
+  src: url(resource/fonts/Staatliches-Regular.ttf);
+}
+@font-face {
+  font-family: "Geist";
+  src: url(resource/fonts/Geist-VariableFont_wght.ttf);
+}
+header {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header nav {
+  width: 95%;
+  height: 95%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav a{
+  width: 20%;
+  height: 50%;
+}
+
+header nav a img{
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+header nav ul {
+  width: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+header nav ul a {
+  font-family: "Staatliches";
+  font-size: 30px;
+  color: #000000;
+  text-decoration: none;
+}
+
+section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(resource/Main.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+section .center {
+  width: 70%;
+  height: 70%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+}
+section .center .center_sec {
+  width: 80%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+section .center .center_sec h5 {
+  font-family: "Geist";
+  text-align: center;
+  font-size: 16px;
+  color: #000000;
+}
+section .center .center_sec .iute {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+section .center .center_sec .iute .nuioms {
+  width: 100%;
+  height: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #000000;
+}
+section .center .center_sec .iute .nuioms p {
+  width: 50%;
+  text-align: left;
+  font-family: "Geist";
+  font-weight: bolder;
+  font-size: 18px;
+  color: #000000;
+}
+section .center .center_sec .iute .nuioms div {
+  width: 50%;
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+section .center .center_sec .iute .nuioms div p {
+  text-align: left;
+  font-family: "Geist";
+  font-weight: bolder;
+  font-size: 18px;
+  color: #000000;
+}
+
+footer {
+  width: 100%;
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff;
+}
+footer .footer {
+  width: 100%;
+  height: 95%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+footer .footer .center_footer {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .verh {
+  width: 100%;
+  height: 30%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .verh div {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .verh div a {
+  font-family: "Staatliches";
+  font-size: 30px;
+  color: #000000;
+  text-decoration: none;
+}
+footer .footer .center_footer .niz {
+  width: 100%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+footer .footer .center_footer .niz img {
+  width: auto;
+  height: 80%;
+}
+footer .footer .center_footer .niz p {
+  text-align: left;
+  font-family: "Geist";
+  font-size: 18px;
+  color: #000000;
+}
+footer img {
+  width: 100%;
+  height: 10%;
+  object-fit: cover;
+  box-sizing: border-box;
+  margin-top: 5px;
+}
+
+@media screen and (max-width: 1024px) {
+  header {
+    width: 100%;
+    height: 8vh;
+  }
+  header nav {
+    width: 90%;
+    height: 90%;
+  }
+  header nav ul {
+    width: 40%;
+  }
+  header nav ul a {
+    font-size: 24px;
+  }
+  section {
+    width: 100%;
+    min-height: 100vh;
+    padding: 50px 0;
+  }
+  section .center {
+    width: 85%;
+    height: auto;
+    min-height: 60%;
+  }
+  section .center .center_sec {
+    width: 90%;
+    height: auto;
+    padding: 40px 0;
+  }
+  section .center .center_sec h5 {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+  section .center .center_sec .iute {
+    width: 100%;
+    height: auto;
+  }
+  section .center .center_sec .iute .nuioms {
+    width: 100%;
+    height: auto;
+    padding: 20px 0;
+  }
+  section .center .center_sec .iute .nuioms p {
+    font-size: 16px;
+  }
+  section .center .center_sec .iute .nuioms div {
+    width: 50%;
+  }
+  section .center .center_sec .iute .nuioms div p {
+    font-size: 16px;
+  }
+  footer .footer .center_footer .verh {
+    width: 100%;
+    height: 40%;
+    flex-direction: column;
+  }
+  footer .footer .center_footer .verh div {
+    width: 100%;
+    height: auto;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh div a {
+    font-size: 24px;
+  }
+  footer .footer .center_footer .niz {
+    align-items: center;
+  }
+  footer .footer .center_footer .niz img {
+    height: 90%;
+  }
+  footer .footer .center_footer .niz p {
+    font-size: 16px;
+  }
+  footer img {
+    height: 8%;
+  }
+}
+@media screen and (max-width: 480px) {
+  header {
+    width: 100%;
+    height: 15vh;
+  }
+  header nav {
+    width: 80%;
+    height: 80%;
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  header nav ul {
+    width: 50%;
+    height: 60%;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  section {
+    width: 100%;
+    height: 80vh;
+  }
+  section .center {
+    width: 90%;
+    height: 50%;
+  }
+  section .center .center_sec h5 {
+    font-size: 12px;
+  }
+  section .center .center_sec .iute p {
+    width: 30%;
+    font-size: 14px;
+  }
+  section .center .center_sec .iute div p {
+    font-size: 14px;
+  }
+  footer .footer .center_footer {
+    width: 90%;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh {
+    width: 100%;
+    height: 30%;
+    flex-direction: column;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh div {
+    width: 100%;
+    align-items: center;
+  }
+  footer .footer .center_footer .verh div a {
+    font-size: 20px;
+  }
+  footer .footer .center_footer .niz {
+    width: 100%;
+    height: 20%;
+    align-items: center;
+    text-align: center;
+  }
+  footer .footer .center_footer .niz img {
+    width: 80%;
+    object-fit: contain;
+  }
+  footer .footer .center_footer .niz p {
+    font-size: 12px;
+  }
+  footer img {
+    width: 100%;
+    height: 4%;
+    margin-top: 3px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
